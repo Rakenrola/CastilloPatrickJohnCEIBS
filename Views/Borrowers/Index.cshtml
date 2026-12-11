@@ -1,0 +1,7 @@
+@model IEnumerable<InventoryMvcApp.Models.Borrower>
+@{ ViewData["Title"] = "Borrowers"; }
+<div class="d-flex justify-content-between align-items-center mb-3"><h1>Borrowers</h1><a asp-action="Create" class="btn btn-success">Add Borrower</a></div>
+<div class="card shadow-sm"><div class="table-responsive"><table class="table table-striped table-hover mb-0 align-middle">
+<thead class="table-dark"><tr><th>Full name</th><th>ID Number</th><th>Borrow records</th><th>Actions</th></tr></thead><tbody>
+@foreach (var b in Model) { <tr><td>@b.FullName</td><td>@b.IdNumber</td><td>@b.BorrowRecords.Count</td><td><a asp-action="Edit" asp-route-id="@b.Id" class="btn btn-sm btn-outline-primary">Edit</a> <a asp-action="Delete" asp-route-id="@b.Id" class="btn btn-sm btn-outline-danger">Delete</a></td></tr> }
+</tbody></table></div></div>

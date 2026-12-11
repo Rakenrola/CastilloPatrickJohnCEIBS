@@ -1,0 +1,15 @@
+@model InventoryMvcApp.Models.Equipment
+@{ ViewData["Title"] = "Add Equipment"; }
+<h1>Add Equipment</h1><form asp-action="Create" class="card card-body shadow-sm"><div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="row">
+<div class="col-md-6 mb-3"><label asp-for="AssetTag" class="form-label"></label><input asp-for="AssetTag" class="form-control" /><span asp-validation-for="AssetTag" class="text-danger"></span></div>
+<div class="col-md-6 mb-3"><label asp-for="ItemName" class="form-label"></label><input asp-for="ItemName" class="form-control" /><span asp-validation-for="ItemName" class="text-danger"></span></div>
+<div class="col-md-6 mb-3"><label asp-for="Brand" class="form-label"></label><input asp-for="Brand" class="form-control" /><span asp-validation-for="Brand" class="text-danger"></span></div>
+<div class="col-md-6 mb-3"><label asp-for="CategoryId" class="form-label"></label><select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-select"><option value="">Select category</option></select><span asp-validation-for="CategoryId" class="text-danger"></span></div>
+<div class="col-md-6 mb-3"><label asp-for="UnitCost" class="form-label"></label><input asp-for="UnitCost" class="form-control" /><span asp-validation-for="UnitCost" class="text-danger"></span></div>
+<div class="col-md-6 mb-3"><label asp-for="TotalQuantity" class="form-label"></label><input asp-for="TotalQuantity" class="form-control" /><span asp-validation-for="TotalQuantity" class="text-danger"></span></div>
+<div class="col-md-6 mb-3"><label asp-for="AvailableStock" class="form-label"></label><input asp-for="AvailableStock" class="form-control" /><span asp-validation-for="AvailableStock" class="text-danger"></span></div>
+<div class="col-md-6 mb-3"><label asp-for="DateAcquired" class="form-label"></label><input asp-for="DateAcquired" class="form-control" /><span asp-validation-for="DateAcquired" class="text-danger"></span></div>
+<div class="col-12 form-check ms-2 mb-3"><input asp-for="IsOperational" class="form-check-input" /><label asp-for="IsOperational" class="form-check-label"></label></div>
+</div><div><button class="btn btn-primary">Save</button> <a asp-action="Index" class="btn btn-secondary">Cancel</a></div></form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }
