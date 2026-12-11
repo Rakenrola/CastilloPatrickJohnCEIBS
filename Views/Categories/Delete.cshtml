@@ -1,0 +1,5 @@
+@model InventoryMvcApp.Models.Category
+@{ ViewData["Title"] = "Delete Category"; }
+<h1>Delete Category</h1><form asp-action="Delete" class="card card-body shadow-sm">
+<div asp-validation-summary="ModelOnly" class="alert alert-danger"></div><p>Delete <strong>@Model.Name</strong>?</p><input type="hidden" asp-for="Id" />
+<div><button class="btn btn-danger">Delete</button> <a asp-action="Index" class="btn btn-secondary">Cancel</a></div></form>
